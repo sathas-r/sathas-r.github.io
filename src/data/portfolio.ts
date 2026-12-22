@@ -548,15 +548,6 @@ export const EVENT_PHOTOS: EventPhoto[] = [
     eventTitle: 'Faculty & Outreach Team',
     caption: 'Team photograph alongside the Computer Science faculty at Ananda College, Devakottai.',
   },
-  {
-    id: 'koviloor-meeting',
-    src: '/images/events/koviloor-meeting.jpg',
-    college: 'Institutional Outreach Meeting',
-    location: 'Koviloor, Tamil Nadu',
-    eventTitle: 'Client & Institutional Discussion',
-    date: '29 July 2026',
-    caption: 'Participating in an institutional software discussion and outreach meeting alongside leadership.',
-  },
 ];
 
 export const NAV_LINKS = [
