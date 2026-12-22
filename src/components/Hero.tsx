@@ -1,8 +1,6 @@
 import { motion } from 'framer-motion';
 import {
   ArrowRight,
-  Code2,
-  Database,
   Download,
   Github,
   Linkedin,
@@ -240,16 +238,6 @@ export function Hero() {
                   </div>
                 </div>
               </div>
-            </div>
-
-            {/* Subtle Floating Accent Chips (desktop/tablet) */}
-            <div className="pointer-events-none absolute -left-5 top-8 hidden items-center gap-2 rounded-xl border border-white/15 bg-navy-950/85 px-3 py-2 text-xs font-medium text-white shadow-glow-sm backdrop-blur-md sm:flex">
-              <Code2 className="h-3.5 w-3.5 text-blue-400" />
-              <span>C# / Web API</span>
-            </div>
-            <div className="pointer-events-none absolute -right-4 top-1/2 hidden -translate-y-1/2 items-center gap-2 rounded-xl border border-white/15 bg-navy-950/85 px-3 py-2 text-xs font-medium text-white shadow-glow-sm backdrop-blur-md sm:flex">
-              <Database className="h-3.5 w-3.5 text-violet-400" />
-              <span>SQL Server</span>
             </div>
           </motion.div>
         </div>
