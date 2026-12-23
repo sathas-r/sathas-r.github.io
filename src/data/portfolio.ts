@@ -146,7 +146,6 @@ export const SKILL_GROUPS: SkillGroup[] = [
       'JavaScript (ES6)',
       'Bootstrap',
       'React.js',
-      'Tailwind CSS',
     ],
   },
   {
@@ -159,6 +158,7 @@ export const SKILL_GROUPS: SkillGroup[] = [
       'RBAC',
       'Swagger / OpenAPI',
       'Twilio SMS Gateway',
+      'Razorpay Integration',
       'Payment Workflows',
       'POS Hardware Integration',
       'Thermal Printers',
